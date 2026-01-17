@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 let url = 'https://demoqa.com/automation-practice-form'
 
 test('No permite mobile menor a 10 dígitos', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -23,6 +24,7 @@ test('No permite mobile menor a 10 dígitos', async ({ page }) => {
 });
 
 test('Mobile envía 10 dígitos cuando se ingresan más', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -46,6 +48,7 @@ test('Mobile envía 10 dígitos cuando se ingresan más', async ({ page }) => {
 
 
 test('No permite mobile con caracteres diferentes a números', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -66,6 +69,7 @@ test('No permite mobile con caracteres diferentes a números', async ({ page }) 
 });
 
 test('No permite una cadena vacía', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 

@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 let url = 'https://demoqa.com/automation-practice-form'
 
 test('No permite enviar email sin @', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -24,6 +25,7 @@ test('No permite enviar email sin @', async ({ page }) => {
 });
 
 test('No permite enviar email sin dominio', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -45,6 +47,7 @@ test('No permite enviar email sin dominio', async ({ page }) => {
 });
 
 test('No permite enviar email con dominio numérico', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -66,6 +69,7 @@ test('No permite enviar email con dominio numérico', async ({ page }) => {
 });
 
 test('No permite enviar email con dominio de un solo caracter', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -87,6 +91,7 @@ test('No permite enviar email con dominio de un solo caracter', async ({ page })
 });
 
 test('No permite enviar email con dominio de más de 5 caracteres', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 

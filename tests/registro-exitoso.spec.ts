@@ -2,6 +2,8 @@ import { test, expect } from '@playwright/test';
 
 test('Registro exitoso completando el formulario', async ({ page }) => {
 
+  test.setTimeout(60000);
+
   await page.goto('https://demoqa.com/automation-practice-form');
 
   // Nombre y Apellido

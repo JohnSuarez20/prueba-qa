@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 let url = 'https://demoqa.com/automation-practice-form'
 
 test('Permite enviar fechas de nacimiento anteriores a 1900', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -25,6 +26,7 @@ test('Permite enviar fechas de nacimiento anteriores a 1900', async ({ page }) =
 });
 
 test('Permite enviar fechas de nacimiento superiores a 2026 (futuras)', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 

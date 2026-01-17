@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test';
 let url = 'https://demoqa.com/automation-practice-form'
 
 test('Combinacion: Male, Sports, NCR', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -34,6 +35,7 @@ test('Combinacion: Male, Sports, NCR', async ({ page }) => {
 });
 
 test('Combinacion: Female, Reading, Music, Haryana', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
@@ -66,6 +68,7 @@ test('Combinacion: Female, Reading, Music, Haryana', async ({ page }) => {
 });
 
 test('Combinacion: Other, Music, Rajasthan', async ({ page }) => {
+  test.setTimeout(60000);
 
   await page.goto(url);
 
